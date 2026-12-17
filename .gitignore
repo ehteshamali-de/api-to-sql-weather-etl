@@ -1,0 +1,14 @@
+# Environment & secrets
+.env
+
+# Database & generated data
+*.db
+*.sqlite
+data/raw/*.json
+logs/*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
